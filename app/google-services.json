@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "913465798818",
+    "firebase_url": "https://cargoservices-23f8e-default-rtdb.firebaseio.com",
+    "project_id": "cargoservices-23f8e",
+    "storage_bucket": "cargoservices-23f8e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913465798818:android:157c7feae1944d700d67fb",
+        "android_client_info": {
+          "package_name": "com.event.networking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDphoV-DJ8ZtkrjwUJa2WsnV6uiiTrqVD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
